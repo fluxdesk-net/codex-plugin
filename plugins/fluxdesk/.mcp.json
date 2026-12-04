@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "fluxdesk": {
+      "type": "http",
+      "url": "https://my.fluxdesk.net/mcp",
+      "oauth_resource": "https://my.fluxdesk.net/mcp"
+    }
+  }
+}

@@ -1,0 +1,33 @@
+{
+  "name": "fluxdesk",
+  "version": "1.0.0",
+  "description": "Work your FluxDesk Spaces from Codex: your work items and next steps, hand-ins with evidence, Space progress and decisions. Signs in with OAuth; you pick the Spaces.",
+  "author": {
+    "name": "FluxDesk",
+    "email": "hi@fluxdesk.net",
+    "url": "https://my.fluxdesk.net/"
+  },
+  "homepage": "https://my.fluxdesk.net/",
+  "keywords": ["fluxdesk", "work-items", "projects", "spaces", "delivery", "evidence", "decisions", "mcp"],
+  "mcpServers": "./.mcp.json",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "FluxDesk",
+    "shortDescription": "Your FluxDesk work, from Codex",
+    "longDescription": "Connect Codex to the FluxDesk Spaces you choose. Codex reads your work items and next steps, prepares hand-ins with evidence for you to confirm, and summarizes Space progress and open decisions. Acceptance and decisions stay with people.",
+    "developerName": "FluxDesk",
+    "category": "Productivity",
+    "capabilities": [],
+    "brandColor": "#5E50D6",
+    "brandColorDark": "#5E50D6",
+    "composerIcon": "./assets/logo.svg",
+    "logo": "./assets/logo.png",
+    "defaultPrompt": [
+      "What are my FluxDesk work items and what should I do next?"
+    ],
+    "screenshots": [],
+    "websiteURL": "https://my.fluxdesk.net/",
+    "supportURL": "https://my.fluxdesk.net/support",
+    "termsOfServiceURL": "https://my.fluxdesk.net/terms"
+  }
+}

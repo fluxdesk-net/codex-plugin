@@ -1,0 +1,20 @@
+{
+  "name": "fluxdesk",
+  "interface": {
+    "displayName": "FluxDesk"
+  },
+  "plugins": [
+    {
+      "name": "fluxdesk",
+      "source": {
+        "source": "local",
+        "path": "./plugins/fluxdesk"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}
